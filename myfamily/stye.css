@@ -1,0 +1,50 @@
+*{  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box;
+}
+ body {
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("img/พื้นหลัง.jpg");
+  background-size: cover;
+  background-position: center;
+}
+ header{
+    display: flex;
+    padding: 10px;
+    /* background-color: #282020; */
+ }
+
+ .logo img{
+    width: 300px;
+    border-radius: 100%;
+ }
+
+ .title{
+    color: white;
+    font-size: 30px;
+    margin-top: -150px;
+    margin-left: 80px;
+    align-self: center;
+ }
+
+ .menu{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    /* background-color: #4e1f1f; */
+ }
+ nav {
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold; */
+ }
+
+ .menu li a{
+    margin-left: auto;
+    text-decoration: none;
+    color: white;
+ } 

@@ -1,0 +1,20 @@
+*{  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box;
+}
+ body {
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("img/พื้นหลัง.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.home{
+    display: flex;
+    margin-top: 300px;
+    margin-bottom: 1000px;
+    justify-content: center; 
+    color: rgb(236, 243, 237);
+    font-size: 40px;
+}

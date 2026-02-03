@@ -1,0 +1,66 @@
+<!-- <!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    .login-box {
+      border: 1px solid #ccc;
+      width: 300px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    input {
+      width: 90%;
+      margin: 5px 0;
+      padding: 8px;
+    }
+
+    button {
+      padding: 8px 20px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- กล่องล็อกอิน -->
+<div class="login-box" id="loginBox">
+  <h3>เข้าสู่ระบบ</h3>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <br>
+  <button onclick="login()">Login</button>
+  <p id="error" style="color:red;"></p>
+</div>
+
+<!-- หน้าแรก -->
+<div id="home" style="display:none;">
+  <h1>ยินดีต้อนรับ 🎉</h1>
+  <p>คุณเข้าสู่หน้าแรกแล้ว</p>
+</div>
+
+<script>
+  function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    // ตั้งยูสกับพาสไว้ก่อน (ตัวอย่าง)
+    if (user === "admin" && pass === "1234") {
+      document.getElementById("loginBox").style.display = "none";
+      document.getElementById("home").style.display = "block";
+    } else {
+      document.getElementById("error").innerText = "ยูสเซอร์หรือรหัสผ่านผิด";
+    }
+  }
+</script>
+
+</body>
+</html> -->

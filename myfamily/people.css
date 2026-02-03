@@ -1,0 +1,126 @@
+*{  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box;
+}
+
+
+/* body{
+    background:linear-gradient(to bottom,#119b26,#032d11);
+    width: 100%;
+} */
+ body {
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("img/พื้นหลัง.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* my family */
+div{
+    display: flex;
+    margin: auto;
+    justify-content: center; 
+    margin-top: 40px; 
+    color: rgb(115, 215, 140);
+    font-size: 30px;
+    /* background-color: black; */
+}
+/* จบแถวที่ my family */
+
+/* แถวที่1 */
+nav.zero{
+    display: flex;
+    width: 100%;
+    margin: 50px auto;
+    justify-content: center;
+    align-items: center; 
+    /* background-color: rgb(236, 149, 19); */
+    gap: 80px;            /*ระยะห่างระหว่างรูป*/
+    margin-bottom: 70px;  /*ระยะห่างด้านล่าง*/
+} 
+.right{
+  margin-left: 10px;
+  margin-right: 100px;
+  margin-bottom: 70px;
+  gap: 30px;
+}
+.left{
+  margin-left: 280px;
+  margin-bottom: 70px;
+  gap: 30px;
+}
+nav img{
+    display: flex ;
+    width: clamp(80px, 15%, 150px);
+    height: auto;
+    max-width: 150px;
+    border-radius: 100%;
+    margin-left: 50px; 
+    margin-top: 50px; 
+}
+/* จบแถวที่1 */
+
+/* แถวที่2 */
+nav.one{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    /* background-color: royalblue; */
+    margin: 70px auto;
+}
+nav.one img{
+    border-radius: 100%;
+    margin-left: 100px; 
+    margin-top: 50px; 
+}
+.sonfather{
+    margin-right: 120px;
+}
+.sonphon{
+    margin-right: 5px;
+    margin-left: 30px;
+}
+.sonp{
+    margin-right: 5px;
+    margin-left: 140px;
+}
+.son{
+    margin-right: 20px;
+    margin-left: 10px;
+}
+
+/* จบแถวที่2 */
+
+/* แถวที่3 */
+nav.two{
+    display: flex;
+    justify-content: center;
+    /* background-color: tomato; */
+    gap: 80px;
+    /* margin: 70px; */
+} 
+nav.two img{
+    /* display: flex ; */
+    /* border-radius: 100%;
+    margin-left: 100px; 
+    margin-top: 50px; 
+    width: clamp(80px, 15%, 150px);
+    height: auto;
+    max-width: 150px; */
+}
+.sonjeb{
+    /* margin-right: 150px; */
+    margin-bottom: 150px;
+}
+.sonning{
+    margin-left: 100px;
+    margin-bottom: 150px;
+}
+.sonview{
+    margin-left: 50px;
+    margin-bottom: 150px;
+}
+
+/* จบแถวที่3 */
